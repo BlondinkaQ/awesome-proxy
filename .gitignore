@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables & proxy credentials
+.env
+.env.*
+proxies.txt
+
+# IDEs & editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files (macOS / Windows)
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
